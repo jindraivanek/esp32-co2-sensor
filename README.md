@@ -2,15 +2,18 @@
 
 ## Features
 - display CO2 and TVOC values
-- send data to MQTT
+- sends data to MQTT (fremqtt.com used as PoC)
 
 TODO images
 
 ## Build
 - Arduino IDE 2 (tested on 2.3.10)
-- Install ESP32 boards support: TODO
+- Install ESP32 boards support: https://espressif.github.io/arduino-esp32/
 - Install libraries:
-  - TODO
+  - ArduinoMqttClient
+  - Adafruit SSD1306
+  - SparkFun SGP30 Arduino Library
+- change WiFi secrets
 
 ## HW
 Board: `DOIT ESP32 DEVKIT V1` from LAFVIN Basic Starter Kit for ESP32 https://www.amazon.de/dp/B0CTMQQ1W4
