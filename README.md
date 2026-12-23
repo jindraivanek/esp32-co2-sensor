@@ -4,7 +4,7 @@
 - display CO2 and TVOC values
 - sends data to MQTT (fremqtt.com used as PoC)
 
-TODO images
+<img width="886" height="1158" alt="image" src="https://github.com/user-attachments/assets/97b9364b-0b8d-4093-930c-641763d3a0e6" />
 
 ## Build
 - Arduino IDE 2 (tested on 2.3.10)
