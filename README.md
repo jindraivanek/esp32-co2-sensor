@@ -16,6 +16,6 @@ TODO images
 - change WiFi secrets
 
 ## HW
-Board: `DOIT ESP32 DEVKIT V1` from LAFVIN Basic Starter Kit for ESP32 https://www.amazon.de/dp/B0CTMQQ1W4
-Display: `SSD1306` from LAFVIN Basic Starter Kit for ESP32 https://www.amazon.de/dp/B0CTMQQ1W4
-Sensor: Adafruit SGP30 Eco2 https://www.amazon.de/dp/B0C4RPNB9H
+- Board: `DOIT ESP32 DEVKIT V1` from LAFVIN Basic Starter Kit for ESP32 https://www.amazon.de/dp/B0CTMQQ1W4
+- Display: `SSD1306` from LAFVIN Basic Starter Kit for ESP32 https://www.amazon.de/dp/B0CTMQQ1W4
+- Sensor: Adafruit SGP30 Eco2 https://www.amazon.de/dp/B0C4RPNB9H
